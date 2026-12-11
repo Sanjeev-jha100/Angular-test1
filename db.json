@@ -1,0 +1,23 @@
+{
+  "Employees": [
+    {
+      "name": "sanjeev",
+      "age": 281,
+      "email": "ajha12188@gmail.com",
+      "id": "1"
+    },
+    {
+      "name": "sanjeev",
+      "age": 29,
+      "email": "sjha12188@gmail.com",
+      "id": "Z86ceElT6pY"
+    },
+    {
+      "name": "vijay",
+      "age": 29,
+      "email": "vijay@gmail.com",
+      "id": "XWguWlhXvcE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

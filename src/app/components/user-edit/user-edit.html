@@ -1,0 +1,10 @@
+<h2>Update this Employee Profile</h2>
+
+<form [formGroup]="userform" (ngSubmit)="onUpdate()">
+    <input type="text" formControlName="name" placeholder="Name"><br><br>
+    <input type="number" formControlName="age" placeholder="age"><br><br>
+    <input type="email" formControlName="email" placeholder="email"><br><br>
+    <button type="submit " [disabled]="userform.invalid">Update user</button>
+    <button (click)="cancel()">cancel</button>
+
+</form>

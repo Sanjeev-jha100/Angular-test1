@@ -1,0 +1,8 @@
+<p> Add New User </p>
+<form [formGroup]="userform" (ngSubmit)="adduser()">
+    <input type="text" formControlName="name" placeholder="Enter name"/><br><br>
+    <input type="number" formControlName="age" placeholder="Enter age"/><br><br>
+    <input type="email" formControlName="email" placeholder="Enter Email"/><br><br>
+    <button type="submit" [disabled]="userform.invalid">Add User</button>
+
+</form>
